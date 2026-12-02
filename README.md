@@ -174,12 +174,17 @@ Confirmadas contra o texto vigente das normas:
 | NR | Base legal (capacitação) | Periodicidade do periódico |
 |----|--------------------------|----------------------------|
 | NR-11 Empilhadeira | item **11.1.5** (operador de empilhadeira) + cartão do item **11.1.6** | não fixada — **12 meses** acompanhando o cartão anual (11.1.6.1) |
+| NR-11 Ponte Rolante | item **11.1.5** + cartão do item **11.1.6**; conteúdo da NR-12 (12.16 e Anexo II) | não fixada — **12 meses** acompanhando o cartão anual |
 | NR-11 Movimentação de Materiais | sem item específico (curso geral, não habilita operador) | não fixada — **24 meses** (prática da empresa) |
 | NR-17 | sem item específico (treinamento geral de ergonomia) | não fixada — **24 meses** (prática da empresa) |
+| NR-10 SEP | item **10.7.2** + Anexo III, item 2 — mín. **40h**, pré-requisito o básico de 40h | **bienal** (item 10.8.8.2) |
 | NR-13 | Anexo I, item **1** (operação de caldeiras) — mín. **40h** + prática supervisionada de **80h** (cat. A) / **60h** (cat. B) | não fixada — atualização por evento (item 1.7) |
 | NR-18 | item **18.14** + Anexo I (Portaria SEPRT 3.733/2020) | bienal — **24 meses**, periódico de **4h** presencial com avaliação |
+| NR-18 Operador de PEMT | item **18.14** + Anexo I, Quadro 1 — **4h** | **4h a cada 2 anos** |
 | NR-20 | item **20.12** + Anexo I — curso conforme atividade e **classe** da instalação (Iniciação 3h; Básico 4/6/8h; Intermediário 12/14/16h; Avançado I 20h; Avançado II 32h; Específico 14/16h) | atualização de **4h**: Básico trienal; Intermediário trienal (cl. I) / bienal (cl. II e III); Avançado I bienal; Avançado II anual |
 | NR-26 | item **26.5.2** (Portaria MTP 2.770/2022) — rotulagem GHS, FDS e uso seguro de produtos químicos | não fixada — **24 meses** (prática da empresa) |
+| NR-32 | item **32.2.4.9** — antes das atividades e de forma continuada, por profissional de saúde | não fixada — **12 meses** (prática da empresa) |
+| NR-33 Supervisor de Entrada | item **33.6** + Anexo III, Quadro 1 — **40h**, ≥50% prática; anuência do RT (33.6.5) | periódico **8h anual** |
 | NR-34 | item **34.5** (trabalho a quente) | anual — **12 meses** |
 | NR-35 | item **35.3** | bienal — **24 meses** |
 
