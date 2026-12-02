@@ -28,6 +28,9 @@
 //           (18.14.5). Conteúdo do periódico é definido pelo empregador; aqui revisa
 //           os cinco tópicos do inicial e atualiza a etapa de obra. O eventual
 //           (carga a critério do empregador) não é este modelo.
+//   NR-18 Operador de PEMT — Anexo I, Quadro 1: inicial 4h e periódico 4h/2 anos;
+//           conteúdo "conforme norma técnica nacional vigente" e prática no modelo
+//           que o operador vai usar (18.14.2.1). Fora da construção civil vale a NR-12.
 //   NR-34 — trabalho a quente no item 34.5 (34.3 é a capacitação geral);
 //           periódico ANUAL (12 meses), mín. 4h.
 //   NR-35 — capacitação no item 35.3; periódico BIENAL (24 meses), 8h.
@@ -56,6 +59,14 @@
 //           NÃO fixa carga nem periodicidade: seletor 2/4/8h (default 4h), 24 meses
 //           = prática da empresa. O conteúdo da parte 6 deve ser adaptado aos
 //           produtos que o cliente realmente usa (FDS na mão).
+//   NR-32 — serviços de saúde. Capacitação no item 32.2.4.9: antes do início das
+//           atividades, de forma continuada e na mudança das condições de exposição,
+//           ministrada por PROFISSIONAL DE SAÚDE. Sem carga nem periodicidade na
+//           norma: seletor 4/8h, 12 meses = prática da empresa.
+//   NR-33 Supervisor de Entrada — Anexo III, Quadro 1 (Portaria 1.690/2022): inicial
+//           40h, periódico 8h ANUAL, ≥50% de prática (item 1.2). Sai com o bloco de
+//           anuência ligado e uma linha em branco para o tipo de espaço confinado e
+//           as atividades, porque o item 33.6.5 exige os dois no certificado.
 //   NR-33 — espaços confinados; periódico ANUAL (12 meses).
 //   NR-33 com Anuência — mesma formação de 16h do modelo "NR-33", acrescida do
 //           bloco de anuência do RT no rodapé da frente (campo "anuencia"), com
@@ -93,6 +104,9 @@
 //           é só do operador). Conteúdo = os 21 itens do PDF agrupados em blocos,
 //           + itens de 11.1, 11.2, 11.3 e NR-17 (bloco 8) incluídos a pedido. ⚠ A OBS final é obrigatória: NÃO habilita a operar
 //           equipamento motorizado (11.1.5/11.1.6) — para isso, "NR-11 Empilhadeira".
+//   NR-11 Ponte Rolante — mesmo enquadramento da empilhadeira (item 11.1.5 + cartão
+//           anual do 11.1.6), com conteúdo da NR-12 (12.16 e Anexo II). Sem carga
+//           fixada: 16h (8T+8P) como piso, validade 12 meses = ciclo do cartão.
 //   NR-12 — máquinas e equipamentos; validade 24 meses (prática da empresa).
 //   NR-12 Reciclagem — a NR-12 NÃO fixa periodicidade nem carga da reciclagem:
 //           exige reciclagem por evento (modificação significativa nas instalações
@@ -139,6 +153,9 @@
 //           "Ajustar modelo". Avançados e Específico exigem RT profissional habilitado
 //           com registro em conselho (20.12.12) — flag rtEngenheiro + rtAviso.
 //           Certificado só para quem teve aproveitamento satisfatório (20.12.13).
+//   NR-10 SEP — curso complementar do Anexo III, item 2: mín. 40h, pré-requisito o
+//           básico de 40h, tópicos (*) dirigidos ao ramo/nível de tensão. Reciclagem
+//           bienal + eventos do 10.8.8.2. Base: item 10.7.2 e Anexo III.
 //   NR-23 — proteção contra incêndios, 8h; validade 24 meses (prática da empresa;
 //           treinamento de brigada segue NBR 14276/Corpo de Bombeiros, não a NR-23).
 //   Brigada de Incêndio (Básico 1) — formação de brigadista pela RT CBMRS n.º 15
@@ -215,7 +232,18 @@ const TEMPLATES = {
     "validadeMeses": 24,
     "fecho": "tendo obtido rendimento satisfatório na avaliação",
     "conteudo": "1. ATUALIZAÇÃO DO PERÍODO: Alterações na NR-18 e nas normas aplicáveis desde o último treinamento; Etapa atual da obra e mudanças no canteiro; Acidentes e quase-acidentes ocorridos e lições aprendidas.\n\n2. CONDIÇÕES E MEIO AMBIENTE DE TRABALHO: Organização do canteiro; Áreas de vivência; Circulação de pessoas, veículos e materiais; Sinalização de segurança e vestimenta de alta visibilidade; Ordem e limpeza.\n\n3. RISCOS INERENTES ÀS ATIVIDADES DESENVOLVIDAS: Queda de altura e de materiais; Choque elétrico; Soterramento em escavações; Máquinas, equipamentos e ferramentas; Movimentação de cargas; Riscos físicos, químicos e ergonômicos da função.\n\n4. EQUIPAMENTOS E PROTEÇÃO COLETIVA DO CANTEIRO: Guarda-corpo, rodapé e fechamento de aberturas; Plataformas de proteção e redes; Linhas de vida e pontos de ancoragem; Andaimes e escadas; Cuidados para não remover ou inutilizar proteções coletivas.\n\n5. USO ADEQUADO DOS EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL: EPI da função; Uso, guarda, conservação e higienização; Inspeção antes do uso e substituição; Certificado de Aprovação (CA).\n\n6. PGR DO CANTEIRO DE OBRAS: Inventário de riscos e plano de ação da obra; Medidas de prevenção previstas para cada etapa; Responsabilidades do trabalhador; Procedimentos em situação de emergência; Direito de recusa diante de risco grave e iminente.\n\n7. AVALIAÇÃO: Verificação do conhecimento adquirido.\n\nOBS: Treinamento periódico do curso básico em segurança do trabalho, conforme a NR-18, item 18.14 e Anexo I, Quadro 1: carga horária de 4 horas a cada 2 anos, ministrado de forma presencial (item 18.14.3) e com avaliação do conhecimento adquirido (item 18.14.5). Pressupõe o treinamento inicial e não o substitui. Não capacita o aluno como multiplicador/instrutor deste treinamento."
+  },  "NR-18 Operador de PEMT": {
+    "nr": "NR-18",
+    "titulo": "CERTIFICADO DE CAPACITAÇÃO — OPERADOR DE PEMT",
+    "sigla": "NR-18 Operador de PEMT",
+    "curso": "CURSO DE OPERADOR DE PLATAFORMA ELEVATÓRIA MÓVEL DE TRABALHO (PEMT)",
+    "baseLegal": "item 18.14 e Anexo I",
+    "carga": "04 horas",
+    "validadeMeses": 24,
+    "fecho": "tendo obtido rendimento satisfatório nas avaliações teórica e prática",
+    "conteudo": "1. PEMT – DEFINIÇÕES E TIPOS: Plataformas tipo tesoura, articulada e telescópica; Autopropelidas e rebocáveis; Componentes – cesto/plataforma, lança ou tesoura, estabilizadores, eixos expansíveis, controles de operação e de emergência.\n\n2. LEGISLAÇÃO E RESPONSABILIDADES: NR-18 e normas técnicas aplicáveis; Manual do fabricante – aplicação, operação, manutenção e inspeções periódicas; Responsabilidades do operador e do empregador.\n\n3. INSPEÇÃO DIÁRIA E TESTE FUNCIONAL: Inspeção do local de trabalho; Controles de operação e de emergência; Dispositivos de segurança; Proteção contra quedas; Sistemas de ar, hidráulico e de combustível; Painéis, cabos e chicotes elétricos; Pneus e rodas; Placas e sinais de aviso; Estabilizadores, eixos e estrutura.\n\n4. OPERAÇÃO SEGURA: Capacidade de carga e limites do fabricante – vento, inclinação e proximidade de redes elétricas; Visão clara do caminho; Distância de obstáculos, depressões, rampas e obstáculos aéreos; Velocidade de deslocamento; Uso obrigatório de SPIQ conectado ao ponto de ancoragem definido pelo fabricante.\n\n5. VEDAÇÕES: Uso de pranchas, escadas ou outros dispositivos para ganhar altura; Uso como guindaste; Trabalho sob condições climáticas de risco; Operação sobre caminhões, andaimes ou veículos não previstos pelo fabricante; Transporte de trabalhadores e materiais alheios ao serviço.\n\n6. EMERGÊNCIAS: Descida de emergência; Resgate do trabalhador na plataforma; Prensamento contra estruturas; Comunicação com a equipe de solo.\n\n7. PRÁTICA: Inspeção pré-uso; Teste funcional; Operação e posicionamento no equipamento em que o operador será autorizado; Descida de emergência.\n\nOBS: Capacitação de operador de PEMT conforme a NR-18, item 18.14 e Anexo I, Quadro 1 – treinamento inicial de 4 horas e periódico de 4 horas a cada 2 anos, com conteúdo conforme norma técnica nacional vigente. A capacitação deve ser compatível com o equipamento a ser utilizado; a prática foi realizada no modelo de PEMT indicado pelo empregador. A NR-18 se aplica à indústria da construção; em outros setores, observar a NR-12. Não capacita o aluno como multiplicador/instrutor deste treinamento."
   },
+
 
   "NR-26": {
     "nr": "NR-26",
@@ -327,7 +355,29 @@ const TEMPLATES = {
     "validadeMeses": 12,
     "fecho": "tendo obtido rendimento satisfatório nas avaliações teórica e prática",
     "conteudo": "1. LEGISLAÇÃO E RESPONSABILIDADES: NR-11 – transporte, movimentação, armazenagem e manuseio de materiais; Treinamento específico e habilitação do operador (item 11.1.5); Cartão de identificação com nome e fotografia (item 11.1.6) e sua revalidação anual mediante exame de saúde (item 11.1.6.1); Responsabilidades do empregador e do operador; Direito de recusa diante de condição insegura.\n\n2. A EMPILHADEIRA: Tipos – elétrica, a combustão (GLP, diesel), patolada, retrátil e trilateral; Componentes – chassi, torre, garfos, contrapeso, protetor do operador, cinto de segurança; Sistemas hidráulico, de tração, de direção e de freios; Painel, comandos e dispositivos de segurança; Sinalização sonora e luminosa de ré.\n\n3. CAPACIDADE E ESTABILIDADE: Placa de capacidade nominal; Centro de carga e triângulo de estabilidade; Efeito da altura de elevação, da inclinação da torre e dos implementos na capacidade; Causas de tombamento lateral e frontal; Conduta em caso de tombamento – permanecer na cabine, segurar firme e inclinar-se para o lado oposto.\n\n4. INSPEÇÃO E MANUTENÇÃO DO OPERADOR: Check-list diário antes do uso – garfos, correntes, mastro, pneus, freios, direção, buzina, luzes, vazamentos, cinto; Bloqueio e comunicação de equipamento com defeito; Abastecimento e troca de cilindro de GLP; Recarga de bateria – área ventilada, EPI e riscos do eletrólito e do hidrogênio.\n\n5. OPERAÇÃO SEGURA: Embarque e desembarque com três pontos de apoio; Uso obrigatório do cinto de segurança; Velocidade compatível com o local e a carga; Trânsito com garfos baixos e torre inclinada para trás; Trânsito em rampas – carregado com a carga voltada para o topo; Visibilidade – trafegar de ré quando a carga obstruir a visão; Cruzamentos, portas e áreas de pedestres; Proibição de transportar pessoas e de elevar pessoas nos garfos sem plataforma própria; Estacionamento – garfos no chão, freio acionado, chave retirada.\n\n6. MOVIMENTAÇÃO E ARMAZENAGEM DE MATERIAIS: Paletes e cargas – inspeção, amarração e centralização; Empilhamento e desempilhamento em porta-paletes e blocados; Altura e afastamento das pilhas, corredores e distância de paredes e estruturas; Carga e descarga de caminhões e uso de docas e niveladoras; Materiais perigosos e frágeis.\n\n7. RISCOS E MEDIDAS DE CONTROLE: Atropelamento, colisão, tombamento, queda de carga e prensamento; Monóxido de carbono em ambientes fechados; Ruído e vibração; Ergonomia na operação; EPI do operador; Sinalização e demarcação de áreas de circulação.\n\n8. EMERGÊNCIAS: Procedimento em caso de acidente; Princípio de incêndio e uso de extintor; Vazamento de GLP, de combustível e de eletrólito; Noções de primeiros socorros.\n\n9. PRÁTICA: Inspeção pré-uso com check-list; Manobras em circuito com cones; Elevação, transporte e empilhamento de paletes em diferentes alturas; Operação em rampa; Estacionamento correto; Avaliação prática individual no equipamento.\n\nOBS: Capacitação conforme a NR-11, item 11.1.5. O operador só está habilitado a operar após receber o cartão de identificação com nome e fotografia, em lugar visível, previsto no item 11.1.6, com validade de um ano e revalidação condicionada a exame de saúde completo (item 11.1.6.1). A habilitação vale para o empregador que ministrou o treinamento e para o tipo de equipamento em que o operador foi avaliado na prática. Não substitui a CNH quando o equipamento transitar em via pública. Não capacita o aluno como multiplicador/instrutor deste treinamento."
+  },  "NR-11 Ponte Rolante": {
+    "nr": "NR-11",
+    "titulo": "CERTIFICADO DE CAPACITAÇÃO — OPERADOR DE PONTE ROLANTE",
+    "sigla": "NR-11 Ponte Rolante",
+    "curso": "CURSO DE OPERADOR DE PONTE ROLANTE E TALHA",
+    "baseLegal": "item 11.1.5",
+    "carga": "16 horas",
+    "cargaLabel": "Carga horária do treinamento",
+    "cargaOpcoes": [
+      {
+        "h": 16,
+        "label": "16 horas — 8h teoria + 8h prática"
+      },
+      {
+        "h": 24,
+        "label": "24 horas"
+      }
+    ],
+    "validadeMeses": 12,
+    "fecho": "tendo obtido rendimento satisfatório nas avaliações teórica e prática",
+    "conteudo": "1. LEGISLAÇÃO E RESPONSABILIDADES: NR-11 – treinamento específico do operador (item 11.1.5) e cartão de identificação com nome e fotografia (item 11.1.6), revalidado anualmente mediante exame de saúde (item 11.1.6.1); NR-12 – capacitação para operação de máquinas e equipamentos; Responsabilidades do empregador e do operador; Direito de recusa.\n\n2. O EQUIPAMENTO: Tipos – ponte rolante, pórtico, semipórtico e talha; Componentes – vigas, carro, trole, gancho, cabos de aço, tambor, freios, fins de curso e limitador de carga; Comandos – botoeira pendente, controle remoto e cabine; Parada de emergência.\n\n3. RISCOS E PROTEÇÕES: Descrição e identificação dos riscos associados ao equipamento e às proteções específicas contra cada um deles; Funcionamento das proteções, como e por que devem ser usadas; Como, em que circunstâncias e por quem uma proteção pode ser removida; O que fazer se uma proteção for danificada ou perder sua função.\n\n4. INSPEÇÃO E MANUTENÇÃO DO OPERADOR: Check-list antes do uso – gancho e trava, cabos, correntes, freios, fins de curso, botoeira e sinalização sonora; Critérios de descarte de cabos e acessórios; Bloqueio e etiquetagem em inspeção, limpeza e manutenção; Comunicação de defeitos.\n\n5. ACESSÓRIOS E AMARRAÇÃO: Cintas, lingas, correntes, manilhas e olhais; Capacidade de carga e fator de ângulo; Centro de gravidade da carga; Métodos de amarração.\n\n6. OPERAÇÃO SEGURA: Capacidade nominal e placa do equipamento; Içamento, translação e descida; Proibição de transitar com carga sobre pessoas; Isolamento e sinalização da área; Sinais manuais padronizados e comunicação com sinaleiro; Movimentos bruscos e balanço da carga.\n\n7. EMERGÊNCIAS: Falta de energia com carga suspensa; Falha de freio ou de comando; Procedimentos em situação de emergência; Noções de primeiros socorros.\n\n8. PRÁTICA: Inspeção pré-uso; Amarração de cargas; Içamento, translação e posicionamento de cargas em circuito; Avaliação prática individual no equipamento.\n\nOBS: Treinamento específico conforme a NR-11, item 11.1.5, com conteúdo da NR-12 (item 12.16 e Anexo II) aplicado à ponte rolante. A NR-11 não fixa carga nem periodicidade do treinamento; a validade de 12 meses acompanha o cartão de identificação do operador (item 11.1.6.1). O operador só está habilitado após receber o cartão com nome e fotografia (item 11.1.6). A habilitação vale para o empregador que ministrou o treinamento e para o tipo de equipamento em que o operador foi avaliado na prática. Reciclagem também quando houver modificação significativa nas instalações, na operação ou nos métodos de trabalho (NR-12, item 12.16.8). Não capacita o aluno como multiplicador/instrutor deste treinamento."
   },
+
   "NR-11 Movimentação de Materiais": {
     "nr": "NR-11",
     "titulo": "CERTIFICADO DE TREINAMENTO — MOVIMENTAÇÃO DE MATERIAIS",
@@ -377,6 +427,28 @@ const TEMPLATES = {
     "fecho": "obtendo o grau de conclusão ao final do curso",
     "conteudo": "1. ATUALIZAÇÃO DO PERÍODO: Alterações na NR-12 e nas normas técnicas aplicáveis desde o último treinamento; Máquinas e equipamentos novos, modificados ou realocados; Mudanças em métodos, processos e organização do trabalho que impliquem novos riscos; Acidentes e quase-acidentes ocorridos que motivaram revisão de procedimento.\n\n2. NR-12 – REVISÃO: Objetivo e campo de aplicação; Responsabilidades do empregador e do trabalhador; Trabalhador capacitado, qualificado, habilitado e autorizado; Direito de recusa diante de risco grave e iminente.\n\n3. RISCOS DAS MÁQUINAS E EQUIPAMENTOS DO SETOR: Descrição e identificação dos riscos associados a cada máquina e equipamento e as proteções específicas contra cada um deles; Riscos mecânicos – zonas de prensagem, corte, arraste, esmagamento e projeção de partículas; Riscos elétricos e outros riscos relevantes.\n\n4. PROTEÇÕES E SISTEMAS DE SEGURANÇA: Proteções fixas e móveis; Dispositivos de intertravamento; Funcionamento das proteções – como e por que devem ser usadas; Como, em que circunstâncias e por quem uma proteção pode ser removida; O que fazer se uma proteção foi danificada ou perdeu sua função.\n\n5. DISPOSITIVOS DE PARTIDA, ACIONAMENTO E PARADA: Comandos de partida e parada; Parada de emergência – localização, teste e rearme; Instalações e dispositivos elétricos.\n\n6. MÉTODO DE TRABALHO SEGURO: Princípios de segurança na utilização da máquina ou equipamento; Inspeção antes do uso; Permissão de trabalho; Sistema de bloqueio e etiquetagem durante inspeção, limpeza, lubrificação e manutenção.\n\n7. MEDIDAS DE CONTROLE E SINALIZAÇÃO: Hierarquia das medidas de controle; EPC e EPI; Sinalização de segurança em máquinas e equipamentos.\n\n8. SITUAÇÕES DE EMERGÊNCIA: Procedimentos em situação de emergência; Noções básicas de primeiros socorros.\n\n9. PRÁTICA: Verificação das proteções e dos dispositivos de parada de emergência; Bloqueio e etiquetagem; Uso seguro de ferramentas como furadeira, parafusadeira elétrica (a bateria) e esmerilhadeira.\n\nOBS: A NR-12 exige capacitação para reciclagem sempre que ocorrerem modificações significativas nas instalações e na operação de máquinas ou troca de métodos, processos e organização do trabalho que impliquem novos riscos; a validade de 24 meses é a periodicidade adotada pela empresa. Pressupõe capacitação inicial válida e não a substitui. Não capacita o aluno como multiplicador/instrutor deste treinamento."
   },
+  "NR-32": {
+    "nr": "NR-32",
+    "titulo": "CERTIFICADO DE CAPACITAÇÃO — NR-32",
+    "sigla": "NR-32",
+    "curso": "CURSO DE SEGURANÇA E SAÚDE NO TRABALHO EM SERVIÇOS DE SAÚDE",
+    "baseLegal": "item 32.2.4.9",
+    "carga": "04 horas",
+    "cargaLabel": "Carga horária do treinamento",
+    "cargaOpcoes": [
+      {
+        "h": 4,
+        "label": "04 horas — padrão"
+      },
+      {
+        "h": 8,
+        "label": "08 horas"
+      }
+    ],
+    "validadeMeses": 12,
+    "fecho": "obtendo o grau de conclusão ao final do curso",
+    "conteudo": "1. NR-32 – OBJETIVO E CAMPO DE APLICAÇÃO: Serviços de saúde; Responsabilidades do empregador e dos trabalhadores.\n\n2. RISCOS BIOLÓGICOS: Dados disponíveis sobre riscos potenciais para a saúde; Vias de transmissão; Classificação dos agentes biológicos; Vacinação dos trabalhadores.\n\n3. MEDIDAS DE CONTROLE E HIGIENE: Medidas de controle que minimizem a exposição aos agentes; Normas e procedimentos de higiene; Higienização das mãos; Proibição de adornos e de alimentação nos postos de trabalho.\n\n4. EQUIPAMENTOS DE PROTEÇÃO: Utilização de equipamentos de proteção coletiva, individual e vestimentas de trabalho; Colocação e retirada seguras.\n\n5. MATERIAIS PERFUROCORTANTES: Proibição do reencape e da desconexão manual de agulhas; Descarte em coletores; Dispositivos de segurança; Plano de prevenção de riscos de acidentes com materiais perfurocortantes.\n\n6. RISCOS QUÍMICOS: Rotulagem e ficha com dados de segurança; Gases medicinais; Medicamentos e drogas de risco.\n\n7. RESÍDUOS DE SERVIÇOS DE SAÚDE: Segregação, acondicionamento e transporte.\n\n8. ACIDENTES E INCIDENTES: Medidas para a prevenção de acidentes e incidentes; Conduta imediata após exposição a material biológico; Comunicação e registro do acidente.\n\nOBS: Capacitação conforme a NR-32, item 32.2.4.9, ministrada antes do início das atividades, de forma continuada e sempre que houver mudança das condições de exposição aos agentes biológicos, durante a jornada de trabalho e por profissional de saúde familiarizado com os riscos inerentes aos agentes biológicos. A NR-32 não fixa carga horária nem periodicidade; a validade de 12 meses é a periodicidade adotada pela empresa. O conteúdo deve ser adaptado aos riscos do serviço de saúde (item 32.2.4.9.1). Não capacita o aluno como multiplicador/instrutor deste treinamento."
+  },
   "NR-33": {
     "nr": "NR-33",
     "curso": "CURSO DE SEGURANÇA EM ESPAÇOS CONFINADOS",
@@ -412,7 +484,19 @@ const TEMPLATES = {
     "validadeMeses": 12,
     "fecho": "obtendo o grau de conclusão ao final do curso",
     "conteudo": "1. ATUALIZAÇÃO DO PERÍODO: Alterações na legislação e nas normas técnicas aplicáveis; Mudanças nos espaços confinados do estabelecimento, nos equipamentos e nos procedimentos desde o último treinamento; Revisão do inventário e da sinalização dos espaços confinados.\n\n2. DEFINIÇÕES E IDENTIFICAÇÃO – REVISÃO: Conceito de espaço confinado; Identificação e sinalização; Espaços confinados existentes no estabelecimento e suas particularidades.\n\n3. RECONHECIMENTO, AVALIAÇÃO E CONTROLE DE RISCOS: Riscos atmosféricos – deficiência e enriquecimento de oxigênio, gases e vapores inflamáveis, agentes tóxicos e atmosfera IPVS; Riscos físicos, mecânicos, elétricos, químicos, biológicos e ergonômicos; Riscos de engolfamento e de soterramento.\n\n4. MONITORAMENTO E AVALIAÇÃO ATMOSFÉRICA: Sequência correta de medição; Uso, calibração e verificação do detector de gases; Interpretação das leituras e limites de entrada; Monitoramento contínuo durante a permanência.\n\n5. PERMISSÃO DE ENTRADA E TRABALHO (PET): Preenchimento, autorização, validade e encerramento; Condições impeditivas; Suspensão e cancelamento da PET; Arquivamento.\n\n6. FUNÇÕES E RESPONSABILIDADES: Supervisor de entrada, vigia e trabalhador autorizado – atribuições de cada um; Comunicação permanente entre vigia e trabalhador; Autoridade do vigia para determinar a saída imediata.\n\n7. MEDIDAS TÉCNICAS DE PREVENÇÃO: Bloqueio e etiquetagem de energias; Isolamento e purga; Ventilação e exaustão forçada; Iluminação e equipamentos elétricos adequados; Barreiras e sinalização do entorno.\n\n8. EQUIPAMENTOS DE PROTEÇÃO: EPI e EPC aplicáveis; Proteção respiratória – respirador de adução de ar, equipamento autônomo, limites de uso e teste de vedação; Cinturão tipo paraquedista, trava-quedas e talabarte; Inspeção antes do uso e conservação.\n\n9. EQUIPAMENTOS E TÉCNICAS DE RESGATE: Tripé, talha e sistema 4/1 com polias e cordas; Tipos de nós utilizados em espaços confinados; Montagem e verificação do sistema de resgate; Plano de resgate e acionamento.\n\n10. PRIMEIROS SOCORROS E EMERGÊNCIA: Avaliação da vítima; Ressuscitação cardiopulmonar – prática em manequim; Remoção e transporte do acidentado; Por que a tentativa de resgate improvisada é a principal causa de morte múltipla em espaço confinado.\n\n11. ANÁLISE DOS ACIDENTES E QUASE-ACIDENTES DO PERÍODO E LIÇÕES APRENDIDAS.\n\n12. EXERCÍCIO PRÁTICO: Simulado de entrada com preenchimento de PET, monitoramento atmosférico, comunicação vigia–trabalhador e resgate.\n\nCapacitado para Trabalhos em: Caldeiras, Caixas d'água, Caminhão Tanque, Cisternas, Digestores, Dutos, Fornos, Forros, Galerias, Moinhos, Poços, Porões, Silos, Tanques, Tubulações, Valas e locais similares aos descritos, para as atividades de Construção, Manutenção, Inspeção, Limpeza, Medição e Arqueação.\n\nOBS: Reciclagem anual do treinamento de espaços confinados, aplicável ao trabalhador autorizado, ao vigia e ao supervisor de entrada. Pressupõe treinamento inicial válido — não substitui a formação de 16 horas do trabalhador autorizado e do vigia, nem a de 40 horas do supervisor de entrada. Este certificado não capacita o aluno como multiplicador/instrutor deste treinamento; não pode ser usado por outra empresa. Apenas o conteúdo programático e a carga horária podem ser aproveitados, nos termos da NR-01, item 1.7.7."
+  },  "NR-33 Supervisor de Entrada": {
+    "nr": "NR-33",
+    "titulo": "CERTIFICADO DE CAPACITAÇÃO — NR-33 SUPERVISOR DE ENTRADA",
+    "sigla": "NR-33 Supervisor de Entrada",
+    "curso": "CURSO DE SUPERVISOR DE ENTRADA EM ESPAÇOS CONFINADOS",
+    "baseLegal": "item 33.6 e Anexo III",
+    "carga": "40 horas",
+    "validadeMeses": 12,
+    "fecho": "tendo obtido aproveitamento satisfatório na avaliação",
+    "anuencia": "Anuência do Responsável Técnico por trabalhos em Espaços Confinados conforme 33.6.5 da NR-33",
+    "conteudo": "TIPO DE ESPAÇO CONFINADO E ATIVIDADES DESENVOLVIDAS (item 33.6.5): ______________________________\n\nCONTEÚDO TEÓRICO E PRÁTICO (mínimo de 50% de prática – Anexo III, item 1.2):\nI. Definições;\nII. Identificação dos espaços confinados;\nIII. Reconhecimento, avaliação e controle de riscos;\nIV. Funcionamento de equipamentos utilizados;\nV. Procedimentos e utilização da Permissão de Entrada e Trabalho (PET);\nVI. Critérios de indicação e uso de equipamentos para controle de riscos;\nVII. Conhecimento sobre práticas seguras em espaços confinados;\nVIII. Legislação de segurança e saúde no trabalho;\nIX. Programa de Proteção Respiratória;\nX. Área classificada;\nXI. Noções de resgate e primeiros socorros;\nXII. Operações de salvamento.\n\nAVALIAÇÃO dos conhecimentos adquiridos (item 33.6.3).\n\nOBS: Capacitação inicial do supervisor de entrada conforme a NR-33, item 33.6 e Anexo III, Quadro 1 – 40 horas, com no mínimo 50% de parte prática. Treinamento periódico ANUAL de 8 horas; treinamento eventual conforme a NR-01 ou quando houver desvios na utilização de equipamentos ou nos procedimentos de entrada. O certificado deve indicar o tipo de espaço confinado e as atividades desenvolvidas e trazer a anuência do responsável técnico (item 33.6.5), registrada no rodapé da frente, assinada e identificada antes de o trabalhador ser designado. Não capacita o aluno como multiplicador/instrutor deste treinamento."
   },
+
   "NR-5": {
     "nr": "NR-5",
     "curso": "CURSO DE FORMAÇÃO DA COMISSÃO INTERNA DE PREVENÇÃO DE ACIDENTES E DE ASSÉDIO (CIPA)",
@@ -455,7 +539,18 @@ const TEMPLATES = {
     "validadeMeses": 24,
     "fecho": "obtendo o grau de conclusão ao final do curso",
     "conteudo": "1. ATUALIZAÇÃO NORMATIVA E DAS INSTALAÇÕES: Alterações na NR-10 e nas normas técnicas aplicáveis desde o último treinamento; Modificações significativas nas instalações elétricas, nos métodos, processos e na organização do trabalho; Revisão do prontuário das instalações elétricas.\n\n2. RISCOS EM INSTALAÇÕES E SERVIÇOS COM ELETRICIDADE – REVISÃO: Choque elétrico, mecanismos e efeitos; Arco elétrico; Queimaduras e quedas; Campos eletromagnéticos.\n\n3. TÉCNICAS DE ANÁLISE DE RISCO: Revisão da Análise Preliminar de Risco; Identificação de riscos adicionais na tarefa; Permissão de Trabalho.\n\n4. MEDIDAS DE CONTROLE DO RISCO ELÉTRICO: Desenergização e as etapas da sequência; Aterramento funcional, de proteção e temporário; Equipotencialização; Seccionamento automático da alimentação; Dispositivos a corrente de fuga; Barreiras, invólucros, bloqueios e impedimentos; Isolamento das partes vivas; Colocação fora de alcance.\n\n5. NORMAS TÉCNICAS E REGULAMENTAÇÃO: NBR 5410, NBR 14039 e demais normas aplicáveis; NR-10 – qualificação, habilitação, capacitação e autorização; Manutenção da condição de trabalhador autorizado.\n\n6. ROTINAS DE TRABALHO E PROCEDIMENTOS: Trabalho em instalações desenergizadas; Liberação para serviços; Sinalização e delimitação de área; Inspeção de áreas, serviços, ferramental e equipamentos; Trabalho sob tensão – condições e restrições.\n\n7. EQUIPAMENTOS DE PROTEÇÃO COLETIVA E INDIVIDUAL: Seleção conforme o risco e a tensão de trabalho; Inspeção antes do uso e periodicidade de ensaio dos equipamentos isolantes; Vestimenta para proteção contra arco elétrico; Guarda, conservação e substituição.\n\n8. RISCOS ADICIONAIS: Trabalho em altura; Espaços confinados; Áreas classificadas; Umidade e condições atmosféricas; Trabalho em proximidade de redes energizadas.\n\n9. PROTEÇÃO E COMBATE A INCÊNDIO: Noções básicas; Medidas preventivas; Métodos de extinção aplicáveis a incêndio de origem elétrica.\n\n10. ACIDENTES DE ORIGEM ELÉTRICA: Causas diretas e indiretas; Discussão dos acidentes e quase-acidentes ocorridos no período e lições aprendidas.\n\n11. PRIMEIROS SOCORROS: Priorização do atendimento; Atendimento a vítima de choque elétrico; Ressuscitação cardiopulmonar – prática em manequim; Técnicas de remoção e transporte de acidentados.\n\n12. RESPONSABILIDADES: Do empregador, dos trabalhadores e dos profissionais que projetam, executam e mantêm as instalações elétricas.\n\nOBS: Reciclagem bienal do curso básico, conforme a NR-10, item 10.8.8, exigida também na troca de função ou de empresa, no retorno de afastamento superior a três meses e na modificação significativa das instalações, métodos, processos ou organização do trabalho. NÃO habilita a atuação em Sistema Elétrico de Potência (SEP) e suas proximidades, que exige o curso complementar específico."
+  },  "NR-10 SEP": {
+    "nr": "NR-10",
+    "titulo": "CERTIFICADO DE CAPACITAÇÃO — NR-10 SEP",
+    "sigla": "NR-10 SEP",
+    "curso": "CURSO COMPLEMENTAR – SEGURANÇA NO SISTEMA ELÉTRICO DE POTÊNCIA (SEP) E EM SUAS PROXIMIDADES",
+    "baseLegal": "item 10.7.2 e Anexo III",
+    "carga": "40 horas",
+    "validadeMeses": 24,
+    "fecho": "tendo obtido aproveitamento satisfatório na avaliação",
+    "conteudo": "1. Organização do Sistema Elétrico de Potência – SEP.\n2. Organização do trabalho: programação e planejamento dos serviços; trabalho em equipe; prontuário e cadastro das instalações; métodos de trabalho; comunicação.\n3. Aspectos comportamentais.\n4. Condições impeditivas para serviços.\n5. Riscos típicos no SEP e sua prevenção: proximidade e contatos com partes energizadas; indução; descargas atmosféricas; estática; campos elétricos e magnéticos; comunicação e identificação; trabalhos em altura, máquinas e equipamentos.\n6. Técnicas de análise de risco no SEP.\n7. Procedimentos de trabalho – análise e discussão.\n8. Técnicas de trabalho sob tensão: em linha viva; ao potencial; em áreas internas; trabalho a distância; trabalhos noturnos; ambientes subterrâneos.\n9. Equipamentos e ferramentas de trabalho – escolha, uso, conservação, verificação e ensaios.\n10. Sistemas de proteção coletiva.\n11. Equipamentos de proteção individual.\n12. Posturas e vestuários de trabalho.\n13. Segurança com veículos e transporte de pessoas, materiais e equipamentos.\n14. Sinalização e isolamento de áreas de trabalho.\n15. Liberação de instalação para serviço e para operação e uso.\n16. Treinamento em técnicas de remoção, atendimento e transporte de acidentados.\n17. Acidentes típicos – análise, discussão e medidas de proteção.\n18. Responsabilidades.\n\nAVALIAÇÃO de aprendizagem.\n\nOBS: Curso complementar conforme a NR-10, item 10.7.2 e Anexo III, item 2 – carga horária mínima de 40 horas, com os tópicos desenvolvidos para as condições de trabalho do ramo, padrão de operação e nível de tensão do trabalhador. Pré-requisito: curso básico de segurança em instalações e serviços em eletricidade (40 horas) concluído com aproveitamento satisfatório. Reciclagem BIENAL e sempre que houver troca de função ou mudança de empresa, retorno de afastamento ou inatividade superior a três meses, ou modificação significativa nas instalações elétricas ou nos métodos, processos e organização do trabalho (item 10.8.8.2). A autorização para intervir no SEP é concedida pela empresa (item 10.8.8.1) e os serviços no SEP não podem ser realizados individualmente (item 10.7.3). Não capacita o aluno como multiplicador/instrutor deste treinamento."
   },
+
   "NR-20 Iniciação": {
     "nr": "NR-20",
     "titulo": "CERTIFICADO DE CAPACITAÇÃO — NR-20 INICIAÇÃO",
