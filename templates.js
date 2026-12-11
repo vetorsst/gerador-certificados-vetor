@@ -130,6 +130,12 @@
 //           de treinamento anterior (NR-01, item 1.7.7 / NR-5) que justifique a redução.
 //           Os 24 meses NÃO são reciclagem fixa: renova-se a cada posse de mandato
 //           (anual + 1 recondução) e aproveita-se treino anterior de até 2 anos.
+//   NR-5 Designado — representante nomeado da NR-05 (item 5.4.13): estabelecimento
+//           fora do Quadro I e sem SESMT. Mesmo treinamento dos cipeiros (5.7.1 e
+//           5.7.2), carga por grau de risco 8/12/16/20h (5.7.4), EaD permitido
+//           (5.7.4.3). Contratada usa o GR da contratante (5.8.4). Construção:
+//           mínimo 8h (Anexo I, 3.5.1). Sem a opção de 6h do modelo NR-5. 24 meses
+//           = aproveitamento de 2 anos (5.7.3); a nomeação é anual (5.4.14).
 //   NR-10 — básico Segurança em Eletricidade, 40h; reciclagem BIENAL (24 meses).
 //   NR-10 Reciclagem — reciclagem BIENAL do curso básico (item 10.8.8), exigida
 //           também fora do prazo: troca de função/empresa, retorno de afastamento
@@ -513,6 +519,36 @@ const TEMPLATES = {
     "validadeMeses": 24,
     "fecho": "obtendo o grau de conclusão ao final do curso",
     "conteudo": "Introdução;\nA Semana Interna de Prevenção de Acidentes do Trabalho;\nEstudo do ambiente, das condições de trabalho, bem como dos riscos originados do processo produtivo;\nNoções sobre acidentes e doenças relacionadas ao trabalho decorrentes das condições de trabalho e da exposição aos riscos existentes no estabelecimento e suas medidas de prevenção;\nMetodologia de investigação e análise de acidentes e doenças relacionadas ao trabalho;\nPrincípios gerais de higiene do trabalho e de medidas de prevenção dos riscos;\nNoções sobre as legislações trabalhista e previdenciária relativas à segurança e saúde no trabalho;\nNoções sobre a inclusão de pessoas com deficiência e reabilitados nos processos de trabalho;\nOrganização da CIPA e outros assuntos necessários ao exercício das atribuições da Comissão;\nPrevenção e combate ao assédio sexual e a outras formas de violência no trabalho."
+  },
+  "NR-5 Designado": {
+    "nr": "NR-5",
+    "titulo": "CERTIFICADO DE CAPACITAÇÃO — DESIGNADO DA NR-05",
+    "sigla": "NR-5 Designado",
+    "curso": "CURSO PARA REPRESENTANTE NOMEADO DA NR-05 (DESIGNADO DA CIPA)",
+    "baseLegal": "itens 5.4.13 e 5.7",
+    "carga": "08 horas",
+    "cargaLabel": "Grau de risco do estabelecimento (define a carga do designado)",
+    "cargaOpcoes": [
+      {
+        "h": 8,
+        "label": "GR1 ou canteiro/frente de obra (Anexo I) — 8 horas"
+      },
+      {
+        "h": 12,
+        "label": "GR2 — 12 horas"
+      },
+      {
+        "h": 16,
+        "label": "GR3 — 16 horas"
+      },
+      {
+        "h": 20,
+        "label": "GR4 — 20 horas"
+      }
+    ],
+    "validadeMeses": 24,
+    "fecho": "obtendo o grau de conclusão ao final do curso",
+    "conteudo": "1. Estudo do ambiente, das condições de trabalho, bem como dos riscos originados do processo produtivo;\n2. Noções sobre acidentes e doenças relacionadas ao trabalho decorrentes das condições de trabalho e da exposição aos riscos existentes no estabelecimento e suas medidas de prevenção;\n3. Metodologia de investigação e análise de acidentes e doenças relacionadas ao trabalho;\n4. Princípios gerais de higiene do trabalho e de medidas de prevenção dos riscos;\n5. Noções sobre as legislações trabalhista e previdenciária relativas à segurança e saúde no trabalho;\n6. Noções sobre a inclusão de pessoas com deficiência e reabilitados nos processos de trabalho;\n7. Organização da CIPA e outros assuntos necessários ao exercício das atribuições da Comissão, aplicados à atuação do representante nomeado da NR-05;\n8. Prevenção e combate ao assédio sexual e a outras formas de violência no trabalho.\n\nOBS: Treinamento do representante nomeado da NR-05 (designado), exigido do estabelecimento que não se enquadra no Quadro I da NR-05 e não é atendido por SESMT (item 5.4.13). Realizado antes da posse (item 5.7.1), com o conteúdo mínimo do item 5.7.2 e carga horária mínima conforme o grau de risco do estabelecimento (item 5.7.4), podendo ser integralmente a distância ou semipresencial (item 5.7.4.3). A nomeação é formalizada ANUALMENTE pela organização (item 5.4.14); o treinamento concluído há menos de 2 anos pode ser aproveitado na mesma organização (item 5.7.3). Em empresa contratada, a carga segue o grau de risco da CONTRATANTE (item 5.8.4). Na indústria da construção (Anexo I, item 3.5.1), carga mínima de 8 horas, com conteúdo de acordo com a etapa da obra."
   },
   "NR-10": {
     "nr": "NR-10",

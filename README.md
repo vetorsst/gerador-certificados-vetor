@@ -177,6 +177,7 @@ Confirmadas contra o texto vigente das normas:
 | NR-11 Ponte Rolante | item **11.1.5** + cartão do item **11.1.6**; conteúdo da NR-12 (12.16 e Anexo II) | não fixada — **12 meses** acompanhando o cartão anual |
 | NR-11 Movimentação de Materiais | sem item específico (curso geral, não habilita operador) | não fixada — **24 meses** (prática da empresa) |
 | NR-17 | sem item específico (treinamento geral de ergonomia) | não fixada — **24 meses** (prática da empresa) |
+| NR-5 Designado | item **5.4.13** (nomeação) + itens **5.7.1 a 5.7.4** — carga por grau de risco **8/12/16/20h**, EaD permitido (5.7.4.3); contratada segue o GR da contratante (5.8.4); construção mín. **8h** (Anexo I, 3.5.1) | não fixada — **24 meses** = aproveitamento de 2 anos (5.7.3); nomeação **anual** (5.4.14) |
 | NR-10 SEP | item **10.7.2** + Anexo III, item 2 — mín. **40h**, pré-requisito o básico de 40h | **bienal** (item 10.8.8.2) |
 | NR-13 | Anexo I, item **1** (operação de caldeiras) — mín. **40h** + prática supervisionada de **80h** (cat. A) / **60h** (cat. B) | não fixada — atualização por evento (item 1.7) |
 | NR-18 | item **18.14** + Anexo I (Portaria SEPRT 3.733/2020) | bienal — **24 meses**, periódico de **4h** presencial com avaliação |
